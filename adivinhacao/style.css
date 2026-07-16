@@ -1,0 +1,4 @@
+body { background-color: #282c34; color: white; font-family: sans-serif; text-align: center; padding-top: 100px; }
+button { padding: 10px 20px; font-size: 16px; background-color: #98c379; border: none; cursor: pointer; border-radius: 5px; font-weight: bold;}
+button:hover { background-color: #7cb059; }
+.voltar { color: #61dafb; text-decoration: none; }
